@@ -1,6 +1,6 @@
-# Rate Limiter and Job Queue
+# Rate Limiter and Job Queue (a solution for the challenge)
 
-FastAPI app with a Redis token bucket rate limiter and Celery background jobs.
+FastAPI app with a Redis token bucket rate limiter and Celery background jobs
 
 ## Run
 
